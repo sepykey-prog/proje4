@@ -1,0 +1,122 @@
+body{
+    background-color:rgb(29, 29, 29);
+}
+#ba{
+    width: 350px;
+    height: 360px;
+    background-color:rgb(35, 35, 35); 
+    box-shadow: 10px 10px 20px 20px;
+    margin-left: 800px;
+    margin-top: 130px;
+    border-radius: 10px;
+}
+#bd{
+ width: 300px;
+ height: 30px;
+ background-color:rgb(33, 140, 79) ;
+ margin-top:30px ;
+ margin-left: 30px;
+ border-radius: 10px;
+ color: white;
+ text-align: center;
+ padding-top: 10px;
+ font-size: 17px;
+}
+#ka{
+    text-align: center;
+   color:rgb(33, 140, 79) ;
+   margin-top: -50px;
+  
+}
+#l{
+    text-align: center;
+    color: white;
+    font-size: 17px;
+    margin-top: -10px;
+}
+#r{
+    text-align: center;
+    color: rgb(158, 158, 158);
+    font-size: 13px;
+    margin-top: -15px;
+}
+#e{
+    text-align:  center;
+    color: rgb(186, 186, 186);
+    font-size: 17px;
+    margin-top: -75px;
+    margin-right: -140px;
+}
+#y{
+    text-align: center;
+    color: rgb(158, 158, 158);
+    font-size: 17px;
+    margin-top: 30px;
+    margin-left: -150px;
+}
+#o{
+    text-align: center;
+    color: rgb(107, 107, 107);
+}
+#z{
+    color: white;
+     margin-top: -40px;
+    margin-left: -150px;
+    text-align: center;
+}
+#n{
+    text-align: right;
+}
+.f{
+    color:rgb(107, 107, 107) ;
+    margin-top: -70px;
+    text-align: center;
+}
+#q{
+color: white;
+font-size: 50px;
+text-align: left;
+margin-top: -360px;
+margin-left: 200px;
+}
+#a{
+    color: aliceblue;
+    font-size: 18px;
+    text-align: center;
+    margin-left: -650px;
+    margin-top: -20px;
+}
+#d{
+     color: rgb(240, 236, 101);
+    font-size: 19px;
+    text-align: center;
+    margin-left: -645px;
+    margin-top: -25px;
+}
+#j{
+    color: rgb(136, 136, 136);
+    text-align: lefts;
+    margin-left: 200px;
+    margin-top: -5px;
+}
+.s{
+    color: rgb(33, 140, 79);
+     margin-left: 200px;
+     margin-top: -15px;
+     word-spacing: 150px;
+}
+.c{
+     margin-left: 200px;
+     margin-top: -30px;
+
+     color: white;
+}
+.m{
+     margin-left: 400px;
+     margin-top: -65px;
+
+     color: white;
+}
+.y{
+    color:rgb(33, 140, 79);
+}
